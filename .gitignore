@@ -1,0 +1,10 @@
+venv_oracle/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.exe
+*.log
+.env
