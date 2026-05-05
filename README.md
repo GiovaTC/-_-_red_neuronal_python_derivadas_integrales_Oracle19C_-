@@ -1,7 +1,9 @@
 # -_-_red_neuronal_python_derivadas_integrales_Oracle19C_- :. 
 🧠 Red Neuronal en Python + Derivadas + Integrales + Oracle 19c:
 
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/8cb05a1f-9eef-43df-a608-6a7b9465804b" />    
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/8cb05a1f-9eef-43df-a608-6a7b9465804b" />        
+
+<img width="2552" height="1077" alt="image" src="https://github.com/user-attachments/assets/993a86ac-aa09-46e7-9247-93367daab9b2" />    
 
 ```
 📌 Solucion completa:
