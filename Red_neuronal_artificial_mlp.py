@@ -1,0 +1,1 @@
+# red mpl . pip install numpy matplotlib tensorflow==2.17 oracledb
