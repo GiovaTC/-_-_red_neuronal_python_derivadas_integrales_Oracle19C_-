@@ -61,7 +61,7 @@ def guardar_en_oracle(x, y_real, y_pred, derivada, integral):
     VALUES (:1, :2, :3, :4, :5)
     """
 
-    data = lista(zip(x, y_real, y_pred, derivada, integral))
+    data = list(zip(x, y_real, y_pred, derivada, integral))
 
     cursor.executemany(sql, data)
     conn.commit()
